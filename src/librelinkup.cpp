@@ -1192,7 +1192,7 @@ uint16_t LIBRELINKUP::get_connection_data(void){
                 //DBGprint_LLU;Serial.print("glucoseMeasurement: ");Serial.print(glucoseMeasurement);
                 
             if(llu_glucose_data.trendArrow == 0){
-                llu_glucose_data.str_trendArrow = "no Data";
+                llu_glucose_data.str_trendArrow = "-";
             }else if(llu_glucose_data.trendArrow == 1){
                 llu_glucose_data.str_trendArrow = "↓";
             }else if(llu_glucose_data.trendArrow == 2){
